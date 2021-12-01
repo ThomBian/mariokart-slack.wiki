@@ -8,8 +8,7 @@ sudo mkdir -p /etc/paths.d && echo /Applications/Postgres.app/Contents/Versions/
 - install brew
 - install [heroku cli](https://devcenter.heroku.com/articles/heroku-command-line)
 
-```
-# Heroku
+# Push code
 ## Setup
 ``` 
 heroku git:remote -a mariokart-talent-bot
