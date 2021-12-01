@@ -29,3 +29,9 @@ git push production master:main
 ``` 
 git push staging master:main
 ```
+
+# Test code
+- Testing code is complicated in local as we need a slack running
+- All testing is done using staging
+
+- Connect to the [Staging slack](https://app.slack.com/client/TTNE3LDDY/CTNE3MRGA)
