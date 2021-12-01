@@ -1,3 +1,14 @@
+# Requirement
+- install [postgresql](http://postgresapp.com/)
+```
+# you'll need to enter your password
+sudo mkdir -p /etc/paths.d && echo /Applications/Postgres.app/Contents/Versions/latest/bin | sudo tee /etc/paths.d/postgresapp
+```
+- [setup ssh](https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/connecting-to-github-with-ssh) with github
+- install brew
+- install [heroku cli](https://devcenter.heroku.com/articles/heroku-command-line)
+
+```
 # Heroku
 ## Setup
 ``` 
