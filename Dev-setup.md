@@ -34,4 +34,4 @@ git push staging master:main
 - Testing code is complicated in local as we need a slack running
 - All testing is done using staging
 
-- Connect to the [Staging slack](https://app.slack.com/client/TTNE3LDDY/CTNE3MRGA)
+- Connect to the [Staging slack](https://patchikouli.slack.com/)
