@@ -19,9 +19,3 @@ git push production master:main
 ``` 
 git push staging master:main
 ```
-
-
-*Deploy*
-```
-git push production master:main
-```
