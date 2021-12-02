@@ -5,7 +5,7 @@
 sudo mkdir -p /etc/paths.d && echo /Applications/Postgres.app/Contents/Versions/latest/bin | sudo tee /etc/paths.d/postgresapp
 ```
 - [setup ssh](https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/connecting-to-github-with-ssh) with github
-- install brew
+- install [brew](https://stackoverflow.com/questions/66666134/how-to-install-homebrew-on-m1-mac)
 - install [heroku cli](https://devcenter.heroku.com/articles/heroku-command-line)
 
 # Push code
